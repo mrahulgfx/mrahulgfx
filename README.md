@@ -26,16 +26,13 @@
 
 ## 🚀 Featured Projects
 
-### 🎬 [CinePulse](https://github.com/CinePulse-Movies-Watchlist) · [Live demo](https://cinepulse-frontend.mrahuls104.workers.dev)
+### 🎬 CinePulse · [Live demo](https://cinepulse-frontend.mrahuls104.workers.dev)
 `React 19` `Express 5` `PostgreSQL` `Prisma 7`
-Movie discovery and watchlist app with an Express REST API over a normalised PostgreSQL schema: four watchlist states, star ratings and an analytics dashboard. Separate frontend and backend repositories.
+Movie discovery and watchlist app with an Express REST API over a normalised PostgreSQL schema: four watchlist states, star ratings and an analytics dashboard.
 
-### ✨ [Lumina](https://github.com/mrahulsit/lumina)
-`React 18` `Express` `PostgreSQL` `Gemini API`
+### ✨ [Lumina](https://github.com/mrahulsit/lumina) · [Live demo](https://gemini-clone-five-mu.vercel.app)
+`React 18` `TypeScript` `Express` `PostgreSQL` `JWT auth` `Gemini API`
 Full-stack AI chat assistant with streaming answers, searchable conversation history in PostgreSQL, web search with citations and image generation.
-
-### ⏱️ [Timesheet Tracker](https://github.com/mrahulsit/Timesheet-Frontend) · [Backend](https://github.com/mrahulsit/Timesheet-Backend)
-Personal full-stack productivity app for recording daily work and generating monthly timesheets, with Excel and PDF export planned.
 
 <details>
 <summary><b>Earlier projects</b></summary>
