@@ -1,4 +1,4 @@
-<!-- Rahul Mishra | GitHub Profile README -->
+<!-- Rahul Mishra | GitHub Profile README 2026 -->
 
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:2563EB&height=190&section=header&text=Rahul%20Mishra&fontSize=42&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=Full%20Stack%20Developer%20%7C%20React%20%7C%20Next.js%20%7C%20Node.js%20%7C%20PostgreSQL&descAlignY=58&descSize=15" alt="Rahul Mishra — Full Stack Developer" width="100%" />
