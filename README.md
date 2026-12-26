@@ -1,7 +1,7 @@
 <a href="https://www.mrahuls.in">
   <picture>
     <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/mrahulgfx/mrahulgfx/main/assets/hero-phone.svg">
-    <img src="assets/hero.svg" width="100%" alt="Rahul Mishra, spelled out in the squares of a contribution graph. Full stack developer, from database to browser.">
+    <img src="assets/hero.svg" width="100%" alt="Rahul Mishra, spelled out in the squares of a contribution graph. Software engineer, from the screen to the API.">
   </picture>
 </a>
 
@@ -13,7 +13,7 @@
   <a href="mailto:mrahuls104@gmail.com"><img src="assets/btn-email.svg" height="42" alt="Email"></a>
 </p>
 
-I'm a full stack developer from Rourkela, India. I spent the last 1.8 years at Aptus Data Labs working on an enterprise GenAI chatbot and a compliance platform, and I build my own products and desktop tools alongside. I'm available now, in Bengaluru or remote.
+I'm a software engineer from Rourkela, India, and most of my work is on the front end. I spent the last 1.8 years at Aptus Data Labs working on an enterprise GenAI chatbot and a compliance platform, and I build my own products and desktop tools alongside. I'm available now, in Bengaluru or remote.
 
 ## Web apps
 
@@ -47,7 +47,7 @@ See what Claude Code, Codex and your other AI agents are doing, and which one ne
 
 **Aptus Data Labs**, Jan 2025 to Oct 2026. Intern, then Junior Software Engineer, then Full Stack Engineer. The code is my employer's, so it isn't public.
 
-- **Enterprise GenAI chatbot:** one of two core frontend developers. Built the chat workspace, search, file upload, model selection and voice input with live transcription.
+- **Enterprise GenAI chatbot:** helped take it from first version to production, mostly on the front end. Built the chat workspace, search, file upload, model selection and voice input with live transcription.
 - **Audit and compliance platform:** set up the frontend architecture and co-built the multi-level approval workflows and role-based access control.
 - **Migrations and delivery:** moved a production app from Create React App to Next.js, and added Vitest, Docker and GitHub Actions CI/CD.
 

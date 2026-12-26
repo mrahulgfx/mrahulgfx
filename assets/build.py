@@ -16,8 +16,8 @@ TEAL, PEARL, LIME, SOFT = "#0b3048", "#f2f0e9", "#b9f12f", "#c8d3d6"
 LEVELS = ["#b9f12f", "#a5dc1c", "#cdf768"]
 MIME = {".webp": "image/webp", ".png": "image/png", ".woff2": "font/woff2"}
 
-STATUS = "Open to full stack and frontend roles"
-TAGLINE = "Full stack developer, from database to browser."
+STATUS = "Open to software engineering roles"
+TAGLINE = "Software engineer, from the screen to the API."
 STACK = "React, Next.js, TypeScript, Node.js, PostgreSQL"
 # file, name, subtitle, crop of the screenshot (x, y, width, height), full image size, repo for the social card
 FULL = (0, 0, 1600, 1000)
@@ -118,7 +118,7 @@ def hero():
     pitch = 632 / 27
     svg("hero-phone", 720, 660, label, (
         graph(spell("RAHUL"), 46, 52, pitch, 27) + graph(spell("MISHRA"), 46, 52 + 8 * pitch, pitch, 27)
-        + text(44, 482, 46, "m", PEARL, "Full stack developer,", 'letter-spacing="-.02em"') + text(44, 536, 46, "m", PEARL, "from database to browser.", 'letter-spacing="-.02em"')
+        + text(44, 482, 46, "m", PEARL, "Software engineer,", 'letter-spacing="-.02em"') + text(44, 536, 46, "m", PEARL, "from the screen to the API.", 'letter-spacing="-.02em"')
         + f'<rect x="46" y="580" width="24" height="24" rx="6" fill="{LIME}"/>' + text(84, 602, 30, "i", LIME, STATUS)
     ), GRID_CSS)
 
