@@ -1,83 +1,65 @@
-<!-- Rahul Mishra | GitHub Profile README 2026 -->
+<a href="https://www.mrahuls.in">
+  <picture>
+    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/mrahulgfx/mrahulgfx/main/assets/hero-phone.svg">
+    <img src="assets/hero.svg" width="100%" alt="Rahul Mishra, spelled out in the squares of a contribution graph. Full stack developer, from database to browser.">
+  </picture>
+</a>
 
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:2563EB&height=190&section=header&text=Rahul%20Mishra&fontSize=42&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=Full%20Stack%20Developer%20%7C%20React%20%7C%20Next.js%20%7C%20Node.js%20%7C%20PostgreSQL&descAlignY=58&descSize=15" alt="Rahul Mishra — Full Stack Developer" width="100%" />
+<p align="center">
+  <br>
+  <a href="https://www.mrahuls.in"><img src="assets/btn-portfolio.svg" height="42" alt="Portfolio"></a>&nbsp;
+  <a href="https://www.mrahuls.in/resume"><img src="assets/btn-resume.svg" height="42" alt="Résumé"></a>&nbsp;
+  <a href="https://www.linkedin.com/in/rahulmishra-dev"><img src="assets/btn-linkedin.svg" height="42" alt="LinkedIn"></a>&nbsp;
+  <a href="mailto:mrahuls104@gmail.com"><img src="assets/btn-email.svg" height="42" alt="Email"></a>
+</p>
 
-  <h3>Building reliable web products with thoughtful user experiences.</h3>
-  <p>Full stack developer with 1.8 years of experience shipping enterprise web apps, GenAI features and REST APIs with React, Next.js, TypeScript, Node.js and PostgreSQL.</p>
+I'm a full stack developer from Rourkela, India. I spent the last 1.8 years at Aptus Data Labs working on an enterprise GenAI chatbot and a compliance platform, and I build my own products and desktop tools alongside. I'm available now, in Bengaluru or remote.
 
-  <a href="https://www.mrahuls.in"><img src="https://img.shields.io/badge/Portfolio-mrahuls.in-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/rahulmishra-dev"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:mrahuls104@gmail.com"><img src="https://img.shields.io/badge/Email-mrahuls104%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+## Web apps
 
-  <p><b>🟢 Open to full stack and frontend roles · Bengaluru or remote · Available immediately</b></p>
-</div>
+<a href="https://support-chat-iq.vercel.app"><img src="assets/supportiq.svg" width="100%" alt="SupportIQ, an AI customer support platform, showing its team inbox"></a>
 
----
+One script tag adds an AI support assistant to any website. It answers from your own docs with cited sources, and hands off to a person when needed.<br>**[Live demo](https://support-chat-iq.vercel.app)** · [Code](https://github.com/mrahulgfx/SupportIQ) · Next.js, PostgreSQL + pgvector, Prisma, OpenRouter
 
-## 👋 About Me
+<a href="https://github.com/mrahulgfx/Hourweft"><img src="assets/hourweft.svg" width="100%" alt="Hourweft, a work-log and timesheet platform, showing its dashboard"></a>
 
-- Full Stack Developer at **Aptus Data Labs** (Jan 2025 – Oct 2026), promoted from intern to Junior Software Engineer to Full Stack Engineer.
-- One of two core engineers on an enterprise **GenAI chatbot and analytics dashboard**: chat workspace, search, file uploads, model selection, voice input with live transcription, admin tools and automated tests.
-- Built **backend API endpoints for text-to-audio conversion with the OpenAI API**, so users can listen to chatbot responses.
-- Set up the frontend architecture of an **enterprise audit and compliance platform** and co-built its planning, versioning and multi-level approval workflows with role-based access control.
-- Migrated a production app from Create React App to **Next.js** and upgraded a legacy app to **Vite, React 19 and TypeScript**, with Vitest, Docker and GitHub Actions CI/CD.
-- Also enjoy UI/UX design and creative work in Figma and Adobe tools.
+Log daily work, import Excel or PDF timesheets with an editable preview, and export formatted reports.<br>**[Code](https://github.com/mrahulgfx/Hourweft)** · Next.js, Express, PostgreSQL, Prisma
 
-## 🚀 Featured Projects
+<a href="https://luminachat-app.vercel.app"><img src="assets/lumina.svg" width="100%" alt="Lumina, a full-stack AI chat assistant, showing its landing page"></a>
 
-### 🎬 CinePulse · [Live demo](https://cinepulse-frontend.mrahuls104.workers.dev)
-`React 19` `Express 5` `PostgreSQL` `Prisma 7`
-Movie discovery and watchlist app with an Express REST API over a normalised PostgreSQL schema: four watchlist states, star ratings and an analytics dashboard.
+Streaming answers, searchable conversation history, web search with citations, and image generation.<br>**[Live demo](https://luminachat-app.vercel.app)** · [Code](https://github.com/mrahulgfx/Lumina) · React, Express, PostgreSQL, Gemini API
 
-### ✨ [Lumina](https://github.com/mrahulsit/lumina) · [Live demo](https://gemini-clone-five-mu.vercel.app)
-`React 18` `TypeScript` `Express` `PostgreSQL` `JWT auth` `Gemini API`
-Full-stack AI chat assistant with streaming answers, searchable conversation history in PostgreSQL, web search with citations and image generation.
+<a href="https://cinepulse-frontend.mrahuls104.workers.dev"><img src="assets/cinepulse.svg" width="100%" alt="CinePulse, a movie discovery and watchlist app, showing its sign-in page"></a>
 
-<details>
-<summary><b>Earlier projects</b></summary>
+Find movies, track what you're watching, rate them, and see your viewing habits on a dashboard.<br>**[Live demo](https://cinepulse-frontend.mrahuls104.workers.dev)** · React, Express, PostgreSQL, Prisma
 
-- **[Pharmacy App](https://github.com/mrahulsit/Pharmacy-App) · [Medicine App](https://github.com/mrahulsit/Medicine-app)**: pharmacy-focused web applications.
-- **[Portfolio 2025](https://github.com/mrahulsit/Portfolio-2025) · [Portfolio React](https://github.com/mrahulsit/Portfolio-react)**: personal portfolio and responsive frontend experiments.
+## Desktop tools
 
-</details>
+<a href="https://github.com/mrahulgfx/runlet"><img src="assets/runlet.svg" width="100%" alt="Runlet, a Win+R launcher written in Rust, showing search results for term"></a>
 
-> Enterprise work done for an employer is described above and on my resume; it is not public source code.
+A fast, native replacement for the Windows Run box. One executable of about 450 KB, with no telemetry and no admin rights needed.<br>**[Download](https://github.com/mrahulgfx/runlet/releases/latest)** · [Code](https://github.com/mrahulgfx/runlet) · Rust, Windows 10 and 11
 
-## 🧰 Tech Stack
+<a href="https://github.com/mrahulgfx/agent-radar"><img src="assets/agent-radar.svg" width="100%" alt="Agent Radar, a desktop widget listing AI agents and their current status"></a>
 
-**Languages**  
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=222) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+See what Claude Code, Codex and your other AI agents are doing, and which one needs you. It makes no LLM calls itself.<br>**[Code](https://github.com/mrahulgfx/agent-radar)** · Node.js, Electron, Chrome extension
 
-**Frontend & UI**  
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white) ![MUI](https://img.shields.io/badge/MUI-007FFF?style=flat-square&logo=mui&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white) ![TanStack Query](https://img.shields.io/badge/TanStack_Query-FF4154?style=flat-square&logo=reactquery&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+## Experience
 
-**Backend & Data**  
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+**Aptus Data Labs**, Jan 2025 to Oct 2026. Intern, then Junior Software Engineer, then Full Stack Engineer. The code is my employer's, so it isn't public.
 
-**AI**  
-![OpenAI](https://img.shields.io/badge/OpenAI_API-412991?style=flat-square&logo=openai&logoColor=white) ![Gemini](https://img.shields.io/badge/Gemini_API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
+- **Enterprise GenAI chatbot:** one of two core frontend developers. Built the chat workspace, search, file upload, model selection and voice input with live transcription.
+- **Audit and compliance platform:** set up the frontend architecture and co-built the multi-level approval workflows and role-based access control.
+- **Migrations and delivery:** moved a production app from Create React App to Next.js, and added Vitest, Docker and GitHub Actions CI/CD.
 
-**Testing, DevOps & Design**  
-![Jest](https://img.shields.io/badge/Jest-C21325?style=flat-square&logo=jest&logoColor=white) ![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white) ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white) ![SonarQube](https://img.shields.io/badge/SonarQube-4E9BCD?style=flat-square&logo=sonarqube&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
+## Tools
 
-## 💼 What I Work On
+| Area | Tools |
+|:--|:--|
+| **Frontend** | React, Next.js, TypeScript, JavaScript, Tailwind CSS |
+| **AI** | Gemini, OpenAI and OpenRouter APIs, vector search, RAG |
+| **Backend and data** | Node.js, Express, FastAPI, PostgreSQL, Prisma |
+| **Testing and delivery** | Jest, Playwright, Vitest, Docker, GitHub Actions |
 
-- Full-stack features end to end: React/Next.js frontends backed by Node.js or FastAPI REST APIs and PostgreSQL
-- Conversational AI interfaces and LLM API integration (streaming, voice, text-to-audio)
-- Enterprise dashboards, workflow approvals and role-based access control
-- Reusable component systems, accessibility and responsive UI
-- Automated testing, code quality and CI/CD
+<a href="mailto:mrahuls104@gmail.com"><img src="assets/say-hi.svg" width="100%" alt="Say hi. Opens an email to Rahul."></a>
 
-## 📊 GitHub
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=mrahulsit&show_icons=true&hide_border=true&rank_icon=github" alt="GitHub statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mrahulsit&layout=compact&hide_border=true" alt="Most used languages" />
-</div>
-
----
-
-<div align="center">
-  <i>Build with curiosity. Ship with care. Keep learning. 🚀</i>
-</div>
+<p align="center"><a href="mailto:mrahuls104@gmail.com">mrahuls104@gmail.com</a></p>
